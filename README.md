@@ -1,4 +1,4 @@
-# Cyvex — Silent-Fix Detection Platform
+# Cyvex — Silent-Fix Detection Platform | dc.gg/cyvex
 
 **Detecting silently-committed security fixes in open source — with an AI
 Copilot that explains every verdict, an IDE surface, and the compliance
